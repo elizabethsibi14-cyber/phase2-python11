@@ -1,0 +1,7 @@
+One thing that was easier in Power BI than in Python was creating visual dashboards. In Power BI, I could simply drag and drop fields to create charts, while in Python I had to write code for each visualization.
+
+On the other hand, Python made it easier to clean and manipulate data. Using pandas, I could filter, group, and transform data much more flexibly compared to Power BI.
+
+I enjoyed working with Python more because it gave me more control and helped me understand what is happening behind the scenes. Writing code also felt more powerful once I got used to it.
+
+If I had to analyze data for a report to share with a teacher or manager, I would use Power BI. This is because Power BI makes it easy to create interactive and visually appealing dashboards that are easier for others to understand.
